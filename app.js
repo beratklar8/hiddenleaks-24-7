@@ -7,8 +7,13 @@ const WEBHOOK = process.env.DISCORD_WEBHOOK_URL || "";
 const API_URL = process.env.FORTNITE_API_URL ||
   "https://fortnite-api.com/v2/cosmetics/new?language=en";
 const INTERVAL_MS = 5 * 60 * 1000;
-const DATA_DIR = process.env.DATA_DIR || __dirname;
+const os = require("node:os");
+
+const DATA_DIR = process.env.DATA_DIR ||
+  path.join(os.tmpdir(), "hiddenleaks-data");
+
 fs.mkdirSync(DATA_DIR, { recursive: true });
+
 const DATA_FILE = path.join(DATA_DIR, "baseline.json");
 
 let status = {
