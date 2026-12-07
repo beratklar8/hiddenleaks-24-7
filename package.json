@@ -1,8 +1,0 @@
-{
-  "name": "hiddenleaks-24-7",
-  "version": "1.0.0",
-  "private": true,
-  "description": "HIDDENLEAKS public Fortnite cosmetics feed monitor",
-  "scripts": { "start": "node app.js" },
-  "engines": { "node": ">=18" }
-}
