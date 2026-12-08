@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HIDDENLEAKS | Fortnite cosmetic updates and discoveries</title>
+<meta name="description" content="Community tracker for new Fortnite cosmetics in a public API feed, with live scanner status.">
+<meta property="og:title" content="HIDDENLEAKS"><meta property="og:description" content="Stay ahead. Discover what's next."><meta property="og:type" content="website">
+<meta name="theme-color" content="#040b0a"><link rel="icon" href="/logo.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Manrope:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="/styles.css"><script src="/site.js" defer></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&display=swap"><script src="/features.js" defer></script><script src="/account.js" defer></script></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="#home"><img src="/logo.svg" alt="" width="36" height="36">HIDDENLEAKS TRACKER</a>
+<nav aria-label="Main"><a href="#home">Home</a><a href="#dashboard">Dashboard</a><a href="#discoveries">Discoveries</a><a href="#updates">Updates</a><a href="#about">About</a></nav></header>
+<main id="main" tabindex="-1">
+<section data-page="home">
+ <div class="hero"><div><h1>Stay Ahead. Discover What's Next.</h1>
+ <p class="lead">Your hub for Fortnite cosmetic updates and discoveries.</p>
+ <p class="actions"><a class="btn" href="#dashboard">Open Dashboard</a><a class="btn ghost" href="#discoveries">View Discoveries</a></p></div>
+ <div class="portal" aria-hidden="true"><i></i><i></i><i></i><img src="/logo.svg" alt=""><b></b><b></b><b></b></div></div>
+ <div class="tiles hub"><a href="#updates" data-topic="rumour"><b>Leaks</b>Unconfirmed posts</a><a href="#updates" data-topic="collab"><b>Collabs</b>Collab posts</a><a href="#updates" data-topic="map"><b>Map</b>Locations</a><a href="#updates" data-topic="all"><b>Updates</b>News and more</a><a href="#discoveries"><b>Cosmetics</b>Skins and items</a><a href="#shop"><b>Item Shop</b>Prices today</a><a href="#status"><b>Status</b>Servers</a><a href="#dashboard"><b>Tracker</b>Live scanner</a></div>
+ <div class="ticker" aria-hidden="true"><div>COSMETICS ◆ SKINS ◆ MAP ◆ NEWS ◆ COLLABS ◆ LIVE EVENTS ◆ COSMETICS ◆ SKINS ◆ MAP ◆ NEWS ◆ COLLABS ◆ LIVE EVENTS ◆ COSMETICS ◆ SKINS ◆ MAP ◆ NEWS ◆ COLLABS ◆ LIVE EVENTS ◆ COSMETICS ◆ SKINS ◆ MAP ◆ NEWS ◆ COLLABS ◆ LIVE EVENTS ◆ </div></div>
+ 
+</section>
+<section data-page="dashboard" hidden><h1>Scanner dashboard</h1>
+ <div class="panel" aria-live="polite"><p class="state" id="state">Connecting</p><p id="result">Contacting the scanner…</p></div>
+ <dl class="stats"><div><dt>API connection</dt><dd id="api">—</dd></div><div><dt>Total discovered items</dt><dd id="found">—</dd></div><div><dt>Last scan attempt</dt><dd id="check">—</dd></div><div><dt>Last successful scan</dt><dd id="success">—</dd></div><div><dt>Scan interval</dt><dd id="interval">—</dd></div>
+ <div><dt>New in latest successful scan</dt><dd id="new">—</dd></div><div><dt>Items in feed</dt><dd id="total">—</dd></div></dl>
+</section>
+<section data-page="discoveries" hidden><h1>Discoveries</h1>
+ <p class="note"><span class="badge">Public API data</span> Every card comes from the monitored public feed. Hand-added news and rumours are on the Updates page.</p>
+</section>
+<section data-page="updates" hidden><h1>Updates</h1>
+ <p class="note">News and map names load automatically. Other entries are added by hand and marked Official or Unconfirmed.</p>
+ <div class="chips" id="topics" role="group" aria-label="Topic"></div><div class="grid" id="updates" aria-live="polite"></div></section>
+<section data-page="about" hidden><h1>About HIDDENLEAKS</h1><div class="prose">
+ <h2>What it does</h2><p>HIDDENLEAKS watches for cosmetics that newly appear in a public Fortnite data feed and lists them for the community.</p>
+ <h2>How data is checked</h2><p>About every five minutes the server requests the feed from fortnite-api.com (unless configured otherwise) and compares item IDs with those it has already seen. The first run only records a starting list.</p>
+ <h2>Updates page</h2><p>Official news and map locations come from the public API. Other entries are added by hand; rumours are not verified.</p>
+ <h2>Limits</h2><p>It does not read game files or encrypted content, and it cannot find every leak. A new feed entry is not a promise of a release date or shop appearance.</p></div></section>
+<section id="feed" hidden><h2 id="feed-title">Recent discoveries</h2>
+ <label class="sr" for="q">Search discoveries</label><input id="q" type="search" placeholder="Search by name">
+ <div class="chips" role="group" aria-label="Category"></div><div class="grid" id="grid" aria-busy="true"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div></section>
+</main>
+<footer>HIDDENLEAKS is a fan project, not affiliated with or endorsed by Epic Games.</footer>
+<noscript><p>Enable JavaScript to see scanner data.</p></noscript>
+</body></html>
